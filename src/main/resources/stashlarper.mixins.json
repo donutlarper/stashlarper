@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.stashlarper.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["InteractionMixin", "PlayerMixin", "DotMixin", "CameraMixin", "LookMixin", "InputMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
